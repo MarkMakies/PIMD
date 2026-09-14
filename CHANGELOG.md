@@ -1,3 +1,15 @@
+### repo — the pre-2026 tree folded in as `Archive/PIMD-OLD/`; KiCad cache files untracked
+
+`~/Projects/PIMD-OLD` (the pre-git tree: pimd301/302 app and firmware, KiCad revs 515–601, data,
+media, scope shots) moved to `Archive/PIMD-OLD/`, and `Archive/` is gitignored so it stays a local
+read-only record and never reaches GitHub. Its dead `.venv`, PyInstaller `build/`/`dist/` and 90
+byte-identical copies of KiCad backup zips were deleted first; its old `CLAUDE.md` became a short
+`README.md` so agents don't load it as instructions. `PIMD604.kicad_prl`, `PIMD604.kicad_sch-bak` and
+`fp-info-cache` are no longer tracked: local UI state and caches, now covered by the machine-wide git
+ignore. (2026-09-14)
+
+---
+
 <!-- Add new entries above this line. Format: ### <file> — v<N> — <short title> -->
 
 ## Archive — consolidated 2026-08-14 (Doc-rev 2.9)

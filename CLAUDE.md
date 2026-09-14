@@ -7,6 +7,9 @@ all specs, measured values, design rationale, the serial protocol, profiles and
 invariants live in **`DESIGN.md`**, which is the ground truth. When you need a
 fact, read `DESIGN.md` (section pointers below). 
 
+`Archive/PIMD-OLD/` is the pre-2026 tree (pimd301/302, KiCad revs 515–601, old data):
+read-only history, gitignored, never a source of current facts.
+
 ## Mindset
 
 - **It already works — refine, don't redesign.** This is a field-tested detector,

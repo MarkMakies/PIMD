@@ -28,3 +28,6 @@ src/data/scratch/
 
 # KiCad auto-backup zips
 Electronics/**/*-backups/
+
+# Pre-2026 tree (was ~/Projects/PIMD-OLD): local read-only history, never published
+Archive/
